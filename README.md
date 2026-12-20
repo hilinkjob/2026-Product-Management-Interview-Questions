@@ -28,7 +28,7 @@ For a complete list, click the following link below:
 ## Daily Interview Questions  🌐 🧭 🏆
 
 <!-- TABLE_START -->
-<p align="center"><sub>Last updated: <b>Dec 19, 2026</b> · 8 questions shown from the last 7 days</sub></p>
+<p align="center"><sub>Last updated: <b>Dec 19, 2026</b> · 7 questions shown from the last 7 days</sub></p>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -39,6 +39,5 @@ For a complete list, click the following link below:
 | **Airbnb** | Product Manager | Product Sense | How would you grow Airbnb's Experiences vertical? | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 16 |
 | **Airbnb** | Product Manager | Execution / Metrics | If bookings drop by 10%, what do you do? | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 15 |
 | **Stripe** | Product Manager | Product Sense | Design an investment app for blue-collar workers. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 14 |
-| **Stripe** | Product Manager | Product Sense | Design a communication app for children. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 13 |
 
 <!-- TABLE_END -->
