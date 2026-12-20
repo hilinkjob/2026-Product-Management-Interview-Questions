@@ -1,0 +1,116 @@
+{
+  "repo": "Daily Product Management Interview Questions by Linkjob.ai",
+  "generated_at": "2026-12-19",
+  "roles": {
+    "pm": {
+      "name": "Product Management (PM)",
+      "slug": "pm"
+    }
+  },
+  "questions": [
+    {
+      "id": "pm-01",
+      "role": "pm",
+      "company": "Meta",
+      "track": "Product Manager",
+      "round": "Product Sense",
+      "question": "Design a travel product for Facebook: cover the business case, user pain points and tradeoffs, and justify which users and solutions you prioritize.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/meta-product-manager-interview-on-product-sense-and-execution-6868",
+      "source_title": "Meta Product Manager interview on product sense and execution - PracHub",
+      "date_added": "Dec 17"
+    },
+    {
+      "id": "pm-02",
+      "role": "pm",
+      "company": "Meta",
+      "track": "Product Manager",
+      "round": "Execution / Metrics",
+      "question": "Investigate a 20% drop in ad revenue: pick the metrics you would look at, diagnose the cause, and explain what you would do next.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/meta-product-manager-execution-round-with-an-ad-revenue-decline-6874",
+      "source_title": "Meta Product Manager execution round with an ad revenue decline - PracHub",
+      "date_added": "Dec 16"
+    },
+    {
+      "id": "pm-03",
+      "role": "pm",
+      "company": "Airbnb",
+      "track": "Product Manager",
+      "round": "Product Sense",
+      "question": "How would you grow Airbnb's Experiences vertical?",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/airbnb-product-manager-product-sense-and-presentation-loop-9018",
+      "source_title": "Airbnb Product Manager product sense and presentation loop - PracHub",
+      "date_added": "Dec 16"
+    },
+    {
+      "id": "pm-04",
+      "role": "pm",
+      "company": "Airbnb",
+      "track": "Product Manager",
+      "round": "Execution / Metrics",
+      "question": "If bookings drop by 10%, what do you do?",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/airbnb-product-manager-product-sense-and-presentation-loop-9018",
+      "source_title": "Airbnb Product Manager product sense and presentation loop - PracHub",
+      "date_added": "Dec 15"
+    },
+    {
+      "id": "pm-05",
+      "role": "pm",
+      "company": "Stripe",
+      "track": "Product Manager",
+      "round": "Product Sense",
+      "question": "Design an investment app for blue-collar workers.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://www.aced.io/guides/stripe-product-manager-interview/experiences",
+      "source_title": "Stripe Product Manager Interview Experiences - Aced (Exponent)",
+      "date_added": "Dec 14"
+    },
+    {
+      "id": "pm-06",
+      "role": "pm",
+      "company": "Stripe",
+      "track": "Product Manager",
+      "round": "Product Sense",
+      "question": "Design a communication app for children.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://www.aced.io/guides/stripe-product-manager-interview/experiences",
+      "source_title": "Stripe Product Manager Interview Experiences - Aced (Exponent)",
+      "date_added": "Dec 13"
+    },
+    {
+      "id": "pm-07",
+      "role": "pm",
+      "company": "Google",
+      "track": "Product Manager",
+      "round": "Product Case",
+      "question": "Live product case: improve onboarding for a scheduling app — segment users, map funnel drop-offs, prioritize interventions, define success metrics, and defend product tradeoffs under pushback.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://www.interviewquery.com/guides/google-product-manager/experiences/40335",
+      "source_title": "Google Product Manager interview experience (December 2026) - Interview Query",
+      "date_added": "Dec 18"
+    },
+    {
+      "id": "pm-08",
+      "role": "pm",
+      "company": "Microsoft",
+      "track": "Principal Product Manager",
+      "round": "Product Strategy & Design",
+      "question": "Choose a product you like, explain how you would change or improve it, and lay out how you would drive revenue from those changes; paired with behavioral deep dives on shifting product strategy and prioritization.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://www.aced.io/guides/microsoft-ai-product-manager-interview/experiences",
+      "source_title": "Microsoft AI Product Manager (PM) Interview Experiences (2026) - Aced",
+      "date_added": "Dec 19"
+    }
+  ]
+}
