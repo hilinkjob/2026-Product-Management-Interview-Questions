@@ -28,7 +28,7 @@ For a complete list, click the following link below:
 ## Daily Interview Questions  🌐 🧭 🏆
 
 <!-- TABLE_START -->
-<p align="center"><sub>Last updated: <b>Dec 19, 2026</b> · 6 questions shown from the last 7 days</sub></p>
+<p align="center"><sub>Last updated: <b>Dec 19, 2026</b> · 5 questions shown from the last 7 days</sub></p>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -37,6 +37,5 @@ For a complete list, click the following link below:
 | **Meta** | Product Manager | Product Sense | Design a travel product for Facebook: cover the business case, user pain points and tradeoffs, and justify which users and solutions you prioritize. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 17 |
 | **Meta** | Product Manager | Execution / Metrics | Investigate a 20% drop in ad revenue: pick the metrics you would look at, diagnose the cause, and explain what you would do next. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 16 |
 | **Airbnb** | Product Manager | Product Sense | How would you grow Airbnb's Experiences vertical? | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 16 |
-| **Airbnb** | Product Manager | Execution / Metrics | If bookings drop by 10%, what do you do? | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 15 |
 
 <!-- TABLE_END -->
