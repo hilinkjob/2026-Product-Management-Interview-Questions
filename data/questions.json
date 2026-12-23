@@ -1,6 +1,6 @@
 {
   "repo": "Daily Product Management Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "roles": {
     "pm": {
       "name": "Product Management (PM)",
@@ -111,6 +111,32 @@
       "source_url": "https://www.aced.io/guides/microsoft-ai-product-manager-interview/experiences",
       "source_title": "Microsoft AI Product Manager (PM) Interview Experiences (2026) - Aced",
       "date_added": "Dec 19"
+    },
+    {
+      "id": "pm-09",
+      "role": "pm",
+      "company": "Google",
+      "track": "Product Manager",
+      "round": "Behavioral / AI Workflow",
+      "question": "How have you adopted AI in your product management workflows? Walk through concrete examples of how you used AI tools and the impact.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role",
+      "source_url": "https://www.tryexponent.com/questions?company=google&role=pm",
+      "source_title": "Google Product Manager Interview Questions (Updated Dec 2026) - Aced (formerly Exponent)",
+      "date_added": "Dec 23"
+    },
+    {
+      "id": "pm-10",
+      "role": "pm",
+      "company": "Palantir",
+      "track": "Product Manager",
+      "round": "Behavioral / Execution",
+      "question": "How did you define the MVP for a product initiative to ensure it was viable while staying small enough to ship quickly?",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role",
+      "source_url": "https://prepfully.com/interview-questions/palantir/product-manager",
+      "source_title": "Palantir PM interview questions (2026 list) - Prepfully",
+      "date_added": "Dec 23"
     }
   ]
 }

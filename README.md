@@ -28,14 +28,14 @@ For a complete list, click the following link below:
 ## Daily Interview Questions  🌐 🧭 🏆
 
 <!-- TABLE_START -->
-<p align="center"><sub>Last updated: <b>Dec 19, 2026</b> · 5 questions shown from the last 7 days</sub></p>
+<p align="center"><sub>Last updated: <b>Dec 23, 2026</b> · 5 questions shown from the last 7 days</sub></p>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Google** | Product Manager | Behavioral / AI Workflow | How have you adopted AI in your product management workflows? Walk through concrete examples of how you used AI tools and the impact. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 23 |
+| **Palantir** | Product Manager | Behavioral / Execution | How did you define the MVP for a product initiative to ensure it was viable while staying small enough to ship quickly? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 23 |
 | **Microsoft** | Principal Product Manager | Product Strategy & Design | Choose a product you like, explain how you would change or improve it, and lay out how you would drive revenue from those changes; paired with behavioral deep dives on shifting product strategy and prioritization. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 19 |
 | **Google** | Product Manager | Product Case | Live product case: improve onboarding for a scheduling app — segment users, map funnel drop-offs, prioritize interventions, define success metrics, and defend product tradeoffs under pushback. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 18 |
 | **Meta** | Product Manager | Product Sense | Design a travel product for Facebook: cover the business case, user pain points and tradeoffs, and justify which users and solutions you prioritize. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 17 |
-| **Meta** | Product Manager | Execution / Metrics | Investigate a 20% drop in ad revenue: pick the metrics you would look at, diagnose the cause, and explain what you would do next. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 16 |
-| **Airbnb** | Product Manager | Product Sense | How would you grow Airbnb's Experiences vertical? | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 16 |
 
 <!-- TABLE_END -->
