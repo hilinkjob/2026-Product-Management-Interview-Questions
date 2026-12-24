@@ -1,6 +1,6 @@
 {
   "repo": "Daily Product Management Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "roles": {
     "pm": {
       "name": "Product Management (PM)",
@@ -137,6 +137,19 @@
       "source_url": "https://prepfully.com/interview-questions/palantir/product-manager",
       "source_title": "Palantir PM interview questions (2026 list) - Prepfully",
       "date_added": "Dec 23"
+    },
+    {
+      "id": "pm-11",
+      "role": "pm",
+      "company": "Meta",
+      "track": "Product Manager",
+      "round": "Product Design / Product Sense",
+      "question": "How would you use LinkedIn data to identify industries for someone changing careers?",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role",
+      "source_url": "https://prepfully.com/interview-questions/meta/product-manager",
+      "source_title": "Meta PM interview questions (2026 list) - Prepfully",
+      "date_added": "Dec 24"
     }
   ]
 }
