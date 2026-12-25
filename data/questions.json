@@ -1,6 +1,6 @@
 {
   "repo": "Daily Product Management Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "roles": {
     "pm": {
       "name": "Product Management (PM)",
@@ -150,6 +150,19 @@
       "source_url": "https://prepfully.com/interview-questions/meta/product-manager",
       "source_title": "Meta PM interview questions (2026 list) - Prepfully",
       "date_added": "Dec 24"
+    },
+    {
+      "id": "pm-12",
+      "role": "pm",
+      "company": "Stripe",
+      "track": "Product Manager",
+      "round": "Product Sense / Product Strategy",
+      "question": "How would you solve the problem of shoplifting and errors in automated stores?",
+      "related_guide": "https://www.linkjob.ai/interview-questions/stripe-interview-questions/",
+      "related_guide_match": "company",
+      "source_url": "https://prepfully.com/interview-questions/stripe/product-manager",
+      "source_title": "Stripe PM interview questions (full 2026 list) - Prepfully",
+      "date_added": "Dec 25"
     }
   ]
 }
