@@ -28,14 +28,14 @@ For a complete list, click the following link below:
 ## Daily Interview Questions  🌐 🧭 🏆
 
 <!-- TABLE_START -->
-<p align="center"><sub>Last updated: <b>Dec 25, 2026</b> · 5 questions shown from the last 7 days</sub></p>
+<p align="center"><sub>Last updated: <b>Dec 26, 2026</b> · 5 questions shown from the last 7 days</sub></p>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Amazon** | Product Manager | Product Design / System Design | Imagine you are the PM for a major airline; how do you design a Loyalty-First booking flow? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 26 |
 | **Stripe** | Product Manager | Product Sense / Product Strategy | How would you solve the problem of shoplifting and errors in automated stores? | [📖 Guide](https://www.linkjob.ai/interview-questions/stripe-interview-questions/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 25 |
 | **Meta** | Product Manager | Product Design / Product Sense | How would you use LinkedIn data to identify industries for someone changing careers? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 24 |
 | **Google** | Product Manager | Behavioral / AI Workflow | How have you adopted AI in your product management workflows? Walk through concrete examples of how you used AI tools and the impact. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 23 |
 | **Palantir** | Product Manager | Behavioral / Execution | How did you define the MVP for a product initiative to ensure it was viable while staying small enough to ship quickly? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 23 |
-| **Microsoft** | Principal Product Manager | Product Strategy & Design | Choose a product you like, explain how you would change or improve it, and lay out how you would drive revenue from those changes; paired with behavioral deep dives on shifting product strategy and prioritization. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 19 |
 
 <!-- TABLE_END -->
