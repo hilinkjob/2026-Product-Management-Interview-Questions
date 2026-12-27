@@ -1,6 +1,6 @@
 {
   "repo": "Daily Product Management Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "roles": {
     "pm": {
       "name": "Product Management (PM)",
@@ -176,6 +176,19 @@
       "source_url": "https://prepfully.com/interview-questions/amazon/product-manager",
       "source_title": "Amazon PM: 2026 interview questions - Prepfully",
       "date_added": "Dec 26"
+    },
+    {
+      "id": "pm-14",
+      "role": "pm",
+      "company": "Airbnb",
+      "track": "Product Manager",
+      "round": "Analytical / Technical",
+      "question": "How would you factor in the cost of labor for installing hardware across SF?",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role (PM guide)",
+      "source_url": "https://prepfully.com/interview-questions/airbnb/product-manager",
+      "source_title": "Airbnb PM: 2026 interview questions - Prepfully",
+      "date_added": "Dec 27"
     }
   ]
 }
