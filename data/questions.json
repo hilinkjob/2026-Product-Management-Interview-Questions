@@ -1,6 +1,6 @@
 {
   "repo": "Daily Product Management Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "roles": {
     "pm": {
       "name": "Product Management (PM)",
@@ -189,6 +189,19 @@
       "source_url": "https://prepfully.com/interview-questions/airbnb/product-manager",
       "source_title": "Airbnb PM: 2026 interview questions - Prepfully",
       "date_added": "Dec 27"
+    },
+    {
+      "id": "pm-15",
+      "role": "pm",
+      "company": "LinkedIn",
+      "track": "Product Manager",
+      "round": "Problem Solving / Product Strategy",
+      "question": "Design a supply chain strategy for a food truck business expanding into new regions.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role (PM guide)",
+      "source_url": "https://prepfully.com/interview-questions/linkedin/product-manager",
+      "source_title": "LinkedIn PM interview questions - 2026 - Prepfully",
+      "date_added": "Dec 28"
     }
   ]
 }
