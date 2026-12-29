@@ -1,6 +1,6 @@
 {
   "repo": "Daily Product Management Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "roles": {
     "pm": {
       "name": "Product Management (PM)",
@@ -202,6 +202,19 @@
       "source_url": "https://prepfully.com/interview-questions/linkedin/product-manager",
       "source_title": "LinkedIn PM interview questions - 2026 - Prepfully",
       "date_added": "Dec 28"
+    },
+    {
+      "id": "pm-16",
+      "role": "pm",
+      "company": "Spotify",
+      "track": "Product Manager",
+      "round": "Problem Solving / Product Design",
+      "question": "How would you design a crisis management app for local neighborhoods during a power outage?",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role (PM guide)",
+      "source_url": "https://prepfully.com/interview-questions/spotify/product-manager",
+      "source_title": "Spotify PM interview questions - 2026 list - Prepfully",
+      "date_added": "Dec 29"
     }
   ]
 }
