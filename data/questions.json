@@ -215,6 +215,19 @@
       "source_url": "https://prepfully.com/interview-questions/spotify/product-manager",
       "source_title": "Spotify PM interview questions - 2026 list - Prepfully",
       "date_added": "Dec 29"
+    },
+    {
+      "id": "pm-17",
+      "role": "pm",
+      "company": "Microsoft",
+      "track": "Product Manager",
+      "round": "Product Design / Product Sense",
+      "question": "Design a feature that automatically converts a video recipe into a text-based shopping list for the user.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role (PM guide)",
+      "source_url": "https://prepfully.com/interview-questions/microsoft/product-manager",
+      "source_title": "2026 Microsoft PM interview questions - Prepfully",
+      "date_added": "Dec 29"
     }
   ]
 }
