@@ -28,11 +28,12 @@ For a complete list, click the following link below:
 ## Daily Interview Questions  🌐 🧭 🏆
 
 <!-- TABLE_START -->
-<p align="center"><sub>Last updated: <b>Dec 29, 2026</b> · 8 questions shown from the last 7 days</sub></p>
+<p align="center"><sub>Last updated: <b>Dec 29, 2026</b> · 9 questions shown from the last 7 days</sub></p>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Spotify** | Product Manager | Problem Solving / Product Design | How would you design a crisis management app for local neighborhoods during a power outage? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 29 |
+| **Microsoft** | Product Manager | Product Design / Product Sense | Design a feature that automatically converts a video recipe into a text-based shopping list for the user. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 29 |
 | **LinkedIn** | Product Manager | Problem Solving / Product Strategy | Design a supply chain strategy for a food truck business expanding into new regions. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 28 |
 | **Airbnb** | Product Manager | Analytical / Technical | How would you factor in the cost of labor for installing hardware across SF? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 27 |
 | **Amazon** | Product Manager | Product Design / System Design | Imagine you are the PM for a major airline; how do you design a Loyalty-First booking flow? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 26 |
