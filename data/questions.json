@@ -1,6 +1,6 @@
 {
   "repo": "Daily Product Management Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "roles": {
     "pm": {
       "name": "Product Management (PM)",
@@ -241,6 +241,19 @@
       "source_url": "https://www.interviewquery.com/guides/salesforce-product-manager/experiences/41066",
       "source_title": "Salesforce Product Manager interview experience (December 2026) | Interview Query",
       "date_added": "Dec 30"
+    },
+    {
+      "id": "pm-19",
+      "role": "pm",
+      "company": "Datadog",
+      "track": "Product Manager",
+      "round": "Four-Round Loop",
+      "question": "Four rounds: (1) hiring manager: behavioral questions plus a metrics-related scenario; (2) analytical: a metrics question about Datadog's products - how would you improve or create a dashboard for a Datadog product like Bits AI? (3) engineering collaboration: tradeoffs and product depth on products you built, e.g., why did you choose an API vs an MCP server? (4) technical: system design - how would you design a WhatsApp feed?",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role (PM guide)",
+      "source_url": "https://prachub.com/interview-experiences/datadog-product-manager-four-round-interview-experience-34162",
+      "source_title": "Datadog Product Manager four-round interview experience | PracHub",
+      "date_added": "Dec 31"
     }
   ]
 }
