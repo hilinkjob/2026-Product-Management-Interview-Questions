@@ -48,6 +48,22 @@ def parse_date_added(date_added, generated):
     return candidate
 
 
+def format_date_with_year(date_added, generated):
+    parsed = parse_date_added(date_added, generated)
+    return f"{date_added}, {parsed.year}"
+
+
+def december_dates_with_wrong_year(text, generated):
+    wrong = []
+    for day in range(1, 32):
+        date_added = f"Dec {day}"
+        parsed = parse_date_added(date_added, generated)
+        labeled = f"{date_added}, {generated.year}"
+        if parsed.year != generated.year and labeled in text:
+            wrong.append(labeled)
+    return wrong
+
+
 def date_key(date_added, generated):
     parsed = parse_date_added(date_added, generated)
     return (parsed.year, parsed.month, parsed.day)
@@ -111,12 +127,11 @@ def displayed_questions(data):
 def build_block(data):
     generated = parse_generated_at(data["generated_at"])
     rows = displayed_questions(data)
-    latest = rows[0]["date_added"] if rows else ""
-    year = generated.year
+    latest = format_date_with_year(rows[0]["date_added"], generated) if rows else ""
     out = []
     if latest:
         out.append(
-            f'<p align="center"><sub>Last updated: <b>{latest}, {year}</b> · '
+            f'<p align="center"><sub>Last updated: <b>{latest}</b> · '
             f"{len(rows)} questions shown from the last {WINDOW_DAYS} days</sub></p>"
         )
         out.append("")
@@ -219,6 +234,19 @@ def validate(data):
         errors.append("centered Linkjob button image is missing")
     if 'src="./static/img/full-guides-cta.svg"' not in readme:
         errors.append("complete-list image is missing")
+
+    if rows:
+        expected_updated = format_date_with_year(rows[0]["date_added"], generated)
+        if f"Last updated: <b>{expected_updated}</b>" not in block:
+            errors.append(
+                f"Last updated must use the year-rolled latest date ({expected_updated})"
+            )
+    wrong_december = december_dates_with_wrong_year(readme, generated)
+    if wrong_december:
+        errors.append(
+            "README shows December dates with the generated year instead of the rolled year: "
+            + ", ".join(wrong_december)
+        )
 
     table_rows = [ln for ln in block.splitlines() if ln.startswith("| **")]
     if len(table_rows) != len(rows):
